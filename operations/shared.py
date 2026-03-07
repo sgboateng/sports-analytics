@@ -30,5 +30,3 @@ class SHAREDOperations():
         end_date = (datetime.now() - timedelta(days=1)).strftime('%Y-%m-%d')
 
         return start_date, end_date
-    
-    

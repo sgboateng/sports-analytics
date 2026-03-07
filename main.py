@@ -5,9 +5,6 @@ from services.nba_archival import NBAARCHIVALService
 
 # Instantiate Services
 soccer_archival_service = SOCCERARCHIVALService()
-
-# Instantiate Services
-soccer_archival_service = SOCCERARCHIVALService()
 nba_archival_service = NBAARCHIVALService()
 
 
@@ -16,10 +13,10 @@ def main() -> None:
     # Print initializing statement
     print('\nInitializing Sports Analytics algorithm...\n')
 
-    # Implement Web Extractor service - SOCCER
+    # Implement Web Extractor Service - SOCCER
     soccer_archival_service.web_extractor_service()
 
-    # Implement Web Extractor service - NBA
+    # Implement Web Extractor Service - NBA
     nba_archival_service.web_extractor_service()
 
     # Print completion statement

@@ -26,7 +26,7 @@ msg_logger = Logger()
 
 class NBAARCHIVALService():
 
-    # Archival service
+    # Archival Service
     def web_extractor_service(self) -> None:
 
         # Get Start & End dates

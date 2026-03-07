@@ -39,4 +39,3 @@ class Logger:
             logger.info(message)
         else:
             logger.error(message)
-
