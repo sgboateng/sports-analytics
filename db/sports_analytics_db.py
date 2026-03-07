@@ -1,4 +1,4 @@
-# db/sportsanalytics.py
+# db/sports_analytics_db.py
 # Import Libraries
 import urllib
 from sqlalchemy import create_engine
